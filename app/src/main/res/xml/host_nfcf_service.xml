@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    The values the NFC stack starts the service with. Arcardia registers the active card's IDm and
+    system code before every emulation, through the module's hooks, and the module replaces the PMm,
+    so these only need to be values the stack accepts without them.
+-->
+<host-nfcf-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/emulator_description">
+    <system-code-filter android:name="4000" />
+    <nfcid2-filter android:name="02FE000000000000" />
+    <t3tPmm-filter android:name="00F1000000014300" />
+</host-nfcf-service>
