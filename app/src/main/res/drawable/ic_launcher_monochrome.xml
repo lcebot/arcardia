@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- An Amusement IC card held to a reader: the AIC logo's zigzag is cut out of the card, showing the
+     background through it, and the contactless waves sit beside the card. The artwork sits a little
+     right of centre, since the card outweighs the waves, and stays inside the 66dp safe circle. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="1.12"
+        android:scaleY="1.12"
+        android:translateX="2.5">
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="M32.2,43.5H58.8A3.2,3.2 0 0 1 62,46.7V61.3A3.2,3.2 0 0 1 58.8,64.5H32.2A3.2,3.2 0 0 1 29,61.3V46.7A3.2,3.2 0 0 1 32.2,43.5ZM45.35,48.03L43.01,55.81L41.19,49.79L38.85,57.56L37.08,51.64L37.03,51.58L35.39,57.07L35.21,57.27L34.32,57.66L34.34,57.72L34.81,57.93L34.98,58.14L35.00,58.38L34.87,58.81L32.50,58.85L32.54,58.89L32.54,59.09L32.58,59.13L32.58,59.29L32.62,59.33L32.62,59.53L32.66,59.57L32.71,59.97L35.69,59.97L36.11,58.62L36.20,58.46L36.40,58.32L37.45,57.86L37.43,57.81L36.71,57.47L36.59,57.27L36.58,57.03L37.02,55.56L37.03,55.53L37.07,55.56L38.37,59.92L38.42,59.97L39.57,59.96L41.19,54.58L41.24,54.65L42.42,58.63L42.46,58.66L43.85,58.66L45.35,53.65L45.40,53.70L47.29,59.96L50.23,59.96L50.24,59.84L50.28,59.80L50.28,59.61L50.32,59.57L50.32,59.37L50.36,59.33L50.36,59.13L50.40,59.09L50.40,58.89L50.44,58.85L50.44,58.65L50.48,58.62L50.50,58.36L48.52,58.36L48.46,58.34L45.40,48.08Z" />
+        <path
+            android:pathData="M65.24,49.76A6,6 0 0 1 65.24,58.24"
+            android:strokeWidth="3.2"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M68.42,46.58A10.5,10.5 0 0 1 68.42,61.42"
+            android:strokeWidth="3.2"
+            android:strokeAlpha="0.75"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M71.61,43.39A15,15 0 0 1 71.61,64.61"
+            android:strokeWidth="3.2"
+            android:strokeAlpha="0.5"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeLineCap="round" />
+    </group>
+</vector>

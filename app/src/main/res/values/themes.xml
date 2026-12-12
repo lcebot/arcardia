@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Every activity follows the light or dark theme, so the window behind it does too while it opens. -->
+    <style name="Theme.Arcardia" parent="android:Theme.DeviceDefault.DayNight">
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@color/page_background</item>
+    </style>
+</resources>

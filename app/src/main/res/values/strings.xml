@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Punctuation: titles, labels, hints and single sentences without a full stop; bodies of two or
+    more sentences with one after each.
+-->
+<resources>
+    <string name="app_name" translatable="false">Arcardia</string>
+    <!-- Shown by LSPosed as the module's description. -->
+    <string name="xposed_description">Arcade card emulation</string>
+    <!-- Shown by the system for the card emulation service. -->
+    <string name="emulator_description">Arcardia card</string>
+
+    <string name="back">Back</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="more">More options</string>
+
+    <!-- Wallet -->
+    <string name="wallet_empty_title">No cards yet</string>
+    <string name="wallet_empty_body">Tap + to add a card</string>
+    <string name="wallet_cards">Cards</string>
+    <string name="wallet_added">%1$s added</string>
+    <string name="add_card">Add</string>
+    <string name="add_expanded">Expanded</string>
+    <string name="add_collapsed">Collapsed</string>
+    <string name="add_scan">Scan a card</string>
+    <string name="add_felica">New Mobile FeliCa</string>
+    <string name="add_enter">Enter manually</string>
+    <string name="card_swap_previous">Swap with previous card</string>
+    <string name="card_swap_next">Swap with next card</string>
+    <string name="card_details">Card details</string>
+    <string name="wallet_deleted">Card deleted</string>
+    <plurals name="wallet_deleted_count">
+        <item quantity="one">%1$d card deleted</item>
+        <item quantity="other">%1$d cards deleted</item>
+    </plurals>
+    <string name="undo">Undo</string>
+
+    <!-- Card kinds, names that stay as they are in every language: the full names once and in full,
+         the short names in lists and on the card. -->
+    <string name="kind_aic_full" translatable="false">Amusement IC</string>
+    <string name="kind_felica_full" translatable="false">Mobile FeliCa</string>
+    <string name="kind_aic" translatable="false">AIC</string>
+    <string name="kind_felica" translatable="false">FeliCa</string>
+    <string name="kind_unknown">Unknown type</string>
+    <!-- Names for cards without one; the argument is the last four digits. -->
+    <string name="card_name_aic" translatable="false">AIC %1$s</string>
+    <string name="card_name_felica" translatable="false">FeliCa %1$s</string>
+    <string name="card_name_unnamed">Unnamed card</string>
+
+    <!-- Emulation, under the card in use and at the top of its page -->
+    <string name="emulation_starting">Getting ready</string>
+    <string name="emulation_ready">Hold near reader</string>
+    <string name="emulation_near">Reader detected</string>
+    <string name="emulation_read">Card read</string>
+    <string name="emulation_refused">Read failed</string>
+    <string name="emulation_refused_body">The reader asked for data the card does not hold</string>
+    <string name="panel_unused">Not in use</string>
+    <string name="failure_nfc_off">NFC is off</string>
+    <string name="failure_no_felica_emulation">The device cannot emulate FeliCa cards</string>
+    <string name="failure_invalid_card">Some card details are invalid</string>
+    <string name="failure_invalid_card_body">Edit the card to correct them</string>
+    <string name="failure_needs_module">Card emulation needs the LSPosed module</string>
+    <string name="failure_refused">The NFC service refused to emulate the card</string>
+    <string name="failure_unavailable">The NFC service did not respond</string>
+    <string name="action_nfc_settings">NFC settings</string>
+    <string name="action_show_status">Status</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_add_scope">Add</string>
+
+    <!-- Status chip and sheet -->
+    <string name="status_chip_checking">Checking</string>
+    <string name="status_chip_active">Active</string>
+    <string name="status_chip_nfc_off">NFC off</string>
+    <string name="status_chip_no_felica_emulation">FeliCa unsupported</string>
+    <string name="status_chip_no_module">No module</string>
+    <string name="status_chip_out_of_scope">Not in scope</string>
+    <string name="status_chip_restart">Restart needed</string>
+    <string name="status_chip_old_controller">Fixed PMm</string>
+    <string name="status_title">Status</string>
+    <string name="status_nfc">NFC</string>
+    <string name="status_nfc_on">On</string>
+    <string name="status_nfc_off">Off</string>
+    <string name="status_nfc_checking">Checking</string>
+    <string name="status_felica_emulation">FeliCa emulation</string>
+    <string name="status_felica_emulation_supported">Supported</string>
+    <string name="status_felica_emulation_unsupported">Not supported by the device, so no card can be emulated</string>
+    <string name="status_module">LSPosed module</string>
+    <string name="status_module_checking">Checking</string>
+    <string name="status_module_not_detected">LSPosed is not running, or the module is not enabled in it</string>
+    <string name="status_module_out_of_scope">The NFC service is not in the module\'s scope</string>
+    <string name="status_module_restart">Enabled, and takes effect after the phone restarts</string>
+    <string name="status_module_outdated">Arcardia was updated, and the new version takes effect after the phone restarts</string>
+    <string name="status_module_loaded">Active in the NFC service</string>
+    <string name="status_pmm">PMm</string>
+    <string name="status_pmm_needs_module">Set once the module loads</string>
+    <string name="status_pmm_old_controller">The NFC chip is older than NCI 2.0 and always sends its own PMm</string>
+    <string name="status_pmm_ready">Each card is emulated with its own PMm</string>
+    <string name="status_pmm_substituted">Last set to %1$s</string>
+    <string name="status_pixel_note">On Pixel phones the NFC chip always answers with the phone\'s own IDm. The PMm and System Code are still emulated, but readers that identify a card by its IDm see the phone instead.</string>
+
+    <!-- Scan sheet -->
+    <string name="scan_title">Scan a card</string>
+    <string name="scan_body">Hold the card flat against the back of the phone</string>
+    <string name="scan_nfc_off">Turn on NFC to scan a card</string>
+    <string name="scan_not_felica">Not a FeliCa card. Use an Amusement IC card instead.</string>
+    <string name="scan_unsupported">This kind of FeliCa card is not supported</string>
+    <string name="scan_no_access_code">The Access Code could not be read. Hold the card still, scan again, or enter the code later.</string>
+    <string name="scan_duplicate">Already added as %1$s</string>
+    <string name="scan_add">Add</string>
+
+    <!-- Card page -->
+    <string name="card_use">Use</string>
+    <string name="card_reveal">Show card info</string>
+    <string name="card_hide">Hide card info</string>
+    <string name="card_edit">Edit</string>
+    <string name="card_qr_code">QR code</string>
+    <string name="card_delete">Delete</string>
+    <string name="card_copied">Copied</string>
+    <string name="section_identifiers">Card info</string>
+    <string name="section_numbers">Card numbers</string>
+    <string name="field_name">Name</string>
+    <string name="field_idm">IDm</string>
+    <string name="field_pmm">PMm</string>
+    <string name="field_system_code">System Code</string>
+    <string name="field_dfc">DFC</string>
+    <string name="field_access_code">Access Code</string>
+    <string name="field_minime" translatable="false">minime</string>
+    <string name="field_zhousensor" translatable="false">zhousensor</string>
+    <string name="field_epass" translatable="false">e-AMUSEMENT PASS</string>
+    <string name="dfc_none">No vendor</string>
+
+    <!-- Edit page -->
+    <string name="edit_title">Edit card</string>
+    <string name="edit_new_title">New card</string>
+    <string name="edit_type">Type</string>
+    <string name="edit_type_aic_note">Emulates a FeliCa Lite-S card, without support yet for card integrity checks started by the reader</string>
+    <string name="edit_type_felica_note">Emulates an Osaifu-Keitai wallet built on FeliCa, which readers do not check for card integrity</string>
+    <string name="edit_idm_hint">16 hex digits</string>
+    <string name="edit_pmm_hint">16 hex digits</string>
+    <string name="edit_pmm_unknown">Not a PMm that arcade readers know</string>
+    <string name="edit_system_code_hint">4 hex digits</string>
+    <string name="edit_dfc_hint">4 hex digits, set by the card\'s vendor</string>
+    <string name="edit_access_code_hint">20 digits, as printed on the back of the card</string>
+    <string name="edit_access_code_felica_hint">20 digits, kept for reference only</string>
+    <string name="edit_random_idm">Random IDm</string>
+    <string name="edit_presets">Known values</string>
+    <string name="edit_color">Color</string>
+    <string name="color_primary">Primary</string>
+    <string name="color_secondary">Secondary</string>
+    <string name="color_tertiary">Tertiary</string>
+    <string name="color_bold">Strong</string>
+    <string name="color_inverse">Contrast</string>
+    <string name="color_amber">Amber</string>
+    <string name="color_green">Green</string>
+    <string name="color_teal">Teal</string>
+    <string name="color_blue">Blue</string>
+    <string name="color_violet">Violet</string>
+    <string name="edit_stamp">Shape</string>
+    <string name="stamp_cookie">Cookie</string>
+    <string name="stamp_pentagon">Pentagon</string>
+    <string name="stamp_gem">Gem</string>
+    <string name="stamp_clover">Clover</string>
+    <string name="stamp_arch">Arch</string>
+    <string name="stamp_burst">Burst</string>
+    <string name="stamp_sunny">Wavy circle</string>
+    <string name="stamp_oval">Oval</string>
+    <string name="discard_title">Discard changes?</string>
+    <string name="discard_body">Changes to the card have not been saved</string>
+    <string name="discard">Discard</string>
+    <string name="keep_editing">Keep editing</string>
+
+    <!-- QR code and import -->
+    <string name="qr_title">Card QR code</string>
+    <string name="qr_body">Scan this code on another device to open it in Arcardia</string>
+    <string name="qr_code_description">QR code of %1$s</string>
+    <string name="import_title">Add card</string>
+    <string name="import_body">The card comes from a QR code. Check it before adding.</string>
+    <string name="import_duplicate">%1$s already has this IDm</string>
+    <string name="import_add">Add</string>
+    <string name="import_unreadable">Code cannot be read</string>
+    <string name="import_unreadable_body">The code may be damaged, or made by a different version of Arcardia</string>
+</resources>

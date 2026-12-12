@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="xposed_description">模拟街机游戏卡</string>
+    <string name="emulator_description">Arcardia 卡片</string>
+
+    <string name="back">返回</string>
+    <string name="cancel">取消</string>
+    <string name="save">保存</string>
+    <string name="more">更多选项</string>
+
+    <!-- Wallet -->
+    <string name="wallet_empty_title">暂无卡片</string>
+    <string name="wallet_empty_body">点击 + 添加卡片</string>
+    <string name="wallet_cards">卡片</string>
+    <string name="wallet_added">已添加“%1$s”</string>
+    <string name="add_card">添加</string>
+    <string name="add_expanded">已展开</string>
+    <string name="add_collapsed">已收起</string>
+    <string name="add_scan">读卡</string>
+    <string name="add_felica">新建 Mobile FeliCa</string>
+    <string name="add_enter">手动填写</string>
+    <string name="card_swap_previous">与前一张交换</string>
+    <string name="card_swap_next">与后一张交换</string>
+    <string name="card_details">卡片详情</string>
+    <string name="wallet_deleted">已删除卡片</string>
+    <plurals name="wallet_deleted_count">
+        <item quantity="other">已删除 %1$d 张卡片</item>
+    </plurals>
+    <string name="undo">撤销</string>
+
+    <!-- Card kinds -->
+    <string name="kind_unknown">未知类型</string>
+    <string name="card_name_unnamed">未命名卡片</string>
+
+    <!-- Emulation -->
+    <string name="emulation_starting">正在准备</string>
+    <string name="emulation_ready">靠近读卡器</string>
+    <string name="emulation_near">检测到读卡器</string>
+    <string name="emulation_read">刷卡成功</string>
+    <string name="emulation_refused">读卡失败</string>
+    <string name="emulation_refused_body">读卡器请求的数据不在卡片中</string>
+    <string name="panel_unused">未在使用</string>
+    <string name="failure_nfc_off">NFC 已关闭</string>
+    <string name="failure_no_felica_emulation">设备无法模拟 FeliCa 卡片</string>
+    <string name="failure_invalid_card">卡片部分信息无效</string>
+    <string name="failure_invalid_card_body">请编辑卡片进行修正</string>
+    <string name="failure_needs_module">模拟卡片需使用 LSPosed 模块</string>
+    <string name="failure_refused">NFC 服务拒绝模拟此卡片</string>
+    <string name="failure_unavailable">NFC 服务没有响应</string>
+    <string name="action_nfc_settings">NFC 设置</string>
+    <string name="action_show_status">状态</string>
+    <string name="action_retry">重试</string>
+    <string name="action_add_scope">添加</string>
+
+    <!-- Status chip and sheet -->
+    <string name="status_chip_checking">正在检查</string>
+    <string name="status_chip_active">已激活</string>
+    <string name="status_chip_nfc_off">NFC 已关闭</string>
+    <string name="status_chip_no_felica_emulation">不支持 FeliCa</string>
+    <string name="status_chip_no_module">未检测到模块</string>
+    <string name="status_chip_out_of_scope">作用域未勾选</string>
+    <string name="status_chip_restart">需要重启</string>
+    <string name="status_chip_old_controller">PMm 固定</string>
+    <string name="status_title">状态</string>
+    <string name="status_nfc">NFC</string>
+    <string name="status_nfc_on">已开启</string>
+    <string name="status_nfc_off">已关闭</string>
+    <string name="status_nfc_checking">正在检查</string>
+    <string name="status_felica_emulation">FeliCa 卡模拟</string>
+    <string name="status_felica_emulation_supported">支持</string>
+    <string name="status_felica_emulation_unsupported">设备不支持，无法模拟卡片</string>
+    <string name="status_module">LSPosed 模块</string>
+    <string name="status_module_checking">正在检查</string>
+    <string name="status_module_not_detected">LSPosed 未运行，或未在其中启用模块</string>
+    <string name="status_module_out_of_scope">NFC 服务不在模块的作用域中</string>
+    <string name="status_module_restart">已启用，重启手机后生效</string>
+    <string name="status_module_outdated">Arcardia 已更新，重启手机后新版本生效</string>
+    <string name="status_module_loaded">已在 NFC 服务中生效</string>
+    <string name="status_pmm">PMm</string>
+    <string name="status_pmm_needs_module">模块加载后设置</string>
+    <string name="status_pmm_old_controller">NFC 芯片早于 NCI 2.0，始终发送自己的 PMm</string>
+    <string name="status_pmm_ready">每张卡片都以自己的 PMm 模拟</string>
+    <string name="status_pmm_substituted">最近一次设为 %1$s</string>
+    <string name="status_pixel_note">Pixel 手机的 NFC 芯片始终以手机自己的 IDm 应答。PMm 和 System Code 仍会模拟，但依靠 IDm 识别卡片的读卡器看到的是手机本身。</string>
+
+    <!-- Scan sheet -->
+    <string name="scan_title">读卡</string>
+    <string name="scan_body">将卡片平贴在手机背面</string>
+    <string name="scan_nfc_off">开启 NFC 后才能扫描卡片</string>
+    <string name="scan_not_felica">不是 FeliCa 卡片，请换用 Amusement IC 卡片</string>
+    <string name="scan_unsupported">不支持此类 FeliCa 卡片</string>
+    <string name="scan_no_access_code">未能读取 Access Code。请拿稳卡片，重新读卡，或稍后手动填写。</string>
+    <string name="scan_duplicate">已添加为“%1$s”</string>
+    <string name="scan_add">添加</string>
+
+    <!-- Card page -->
+    <string name="card_use">使用</string>
+    <string name="card_reveal">显示卡片信息</string>
+    <string name="card_hide">隐藏卡片信息</string>
+    <string name="card_edit">编辑</string>
+    <string name="card_qr_code">二维码</string>
+    <string name="card_delete">删除</string>
+    <string name="card_copied">已复制</string>
+    <string name="section_identifiers">卡片信息</string>
+    <string name="section_numbers">卡号</string>
+    <string name="field_name">名称</string>
+    <string name="field_idm">IDm</string>
+    <string name="field_pmm">PMm</string>
+    <string name="field_system_code">System Code</string>
+    <string name="field_dfc">DFC</string>
+    <string name="field_access_code">Access Code</string>
+    <string name="dfc_none">无厂商</string>
+
+    <!-- Edit page -->
+    <string name="edit_title">编辑卡片</string>
+    <string name="edit_new_title">新建卡片</string>
+    <string name="edit_type">类型</string>
+    <string name="edit_type_aic_note">模拟 FeliCa Lite-S 卡片，暂不支持读卡方发起的卡片完整性校验</string>
+    <string name="edit_type_felica_note">模拟基于 FeliCa 的 Osaifu-Keitai 电子钱包，不会被读卡方发起卡片完整性校验</string>
+    <string name="edit_idm_hint">16 位十六进制数</string>
+    <string name="edit_pmm_hint">16 位十六进制数</string>
+    <string name="edit_pmm_unknown">不是街机读卡器支持的 PMm</string>
+    <string name="edit_system_code_hint">4 位十六进制数</string>
+    <string name="edit_dfc_hint">4 位十六进制数，由卡片厂商决定</string>
+    <string name="edit_access_code_hint">20 位数字，印在卡片背面</string>
+    <string name="edit_access_code_felica_hint">20 位数字，仅供记录查看</string>
+    <string name="edit_random_idm">随机 IDm</string>
+    <string name="edit_presets">常用值</string>
+    <string name="edit_color">颜色</string>
+    <string name="color_primary">主色</string>
+    <string name="color_secondary">次色</string>
+    <string name="color_tertiary">第三色</string>
+    <string name="color_bold">强调色</string>
+    <string name="color_inverse">反色</string>
+    <string name="color_amber">琥珀色</string>
+    <string name="color_green">绿色</string>
+    <string name="color_teal">青色</string>
+    <string name="color_blue">蓝色</string>
+    <string name="color_violet">紫色</string>
+    <string name="edit_stamp">形状</string>
+    <string name="stamp_cookie">曲奇</string>
+    <string name="stamp_pentagon">五边形</string>
+    <string name="stamp_gem">宝石</string>
+    <string name="stamp_clover">四叶草</string>
+    <string name="stamp_arch">拱门</string>
+    <string name="stamp_burst">星芒</string>
+    <string name="stamp_sunny">波浪圆</string>
+    <string name="stamp_oval">椭圆</string>
+    <string name="discard_title">舍弃更改？</string>
+    <string name="discard_body">对卡片的更改尚未保存</string>
+    <string name="discard">舍弃</string>
+    <string name="keep_editing">继续编辑</string>
+
+    <!-- QR code and import -->
+    <string name="qr_title">卡片二维码</string>
+    <string name="qr_body">在其他设备上扫描此二维码，跳转到 Arcardia</string>
+    <string name="qr_code_description">“%1$s”的二维码</string>
+    <string name="import_title">添加卡片</string>
+    <string name="import_body">卡片来自二维码，确认无误后即可添加</string>
+    <string name="import_duplicate">“%1$s”已使用此 IDm</string>
+    <string name="import_add">添加</string>
+    <string name="import_unreadable">无法读取二维码</string>
+    <string name="import_unreadable_body">二维码可能已损坏，或由其他版本的 Arcardia 生成</string>
+</resources>
