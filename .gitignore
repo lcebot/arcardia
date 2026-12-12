@@ -1,0 +1,9 @@
+*.iml
+.gradle
+.idea
+.kotlin
+build
+local.properties
+*.apk
+# Reference sources read during development, not part of the project.
+refs
